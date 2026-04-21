@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="../css/style.css">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }.logoo{
+            width: 100%;
+        }.logoo .img_logoo{
+            width: 170px;
+            margin: -35px auto;
+        }
+        .login-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.75rem;
+            font-size: 0.875rem;
+            transition: all 0.2s;
+            outline: none;
+            font-weight: 500;
+        }
+
+        .input-group input:focus {
+            border-color: #06A3DA;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.05);
+        }.text_color{
+            color:#06A3DA;
+        }.bg_color{
+            background-color: #06A3DA;
+        }
+
+      
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="login-card">
+        <!-- Logo -->
+        <div class="text-center mb-8">
+            <a href="index.html" class="logoo">
+                <img src="../img/WhatsApp_Image_2025-12-15_at_19.39.44_73a081ef-removebg-preview.png" alt="Sanad" class="img_logoo">
+            </a>
+            <p class="text-sm font-medium ">Welcome</p>
+        </div>
+
+        <!-- Form -->
+        <form action="./joining_code.html" class="space-y-5">
+            <div class="input-group">
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-2 px-1">Email /
+                    Username</label>
+                <input type="text" placeholder="name@example.com"  required>
+            </div>
+
+            <div class="input-group">
+                <div class="flex justify-between items-center mb-2 px-1">
+                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest">Password</label>
+                </div>
+                <input type="password" placeholder="••••••••••••" required>
+            </div>
+            <button  type="submit"class="btn_go" >
+                Login
+            </button>
+        </form>
+    </div>
+
+</body>
+
+</html>

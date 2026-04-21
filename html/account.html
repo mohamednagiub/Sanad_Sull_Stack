@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Sanad V2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="../css/style.css">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 2rem 0;
+        }
+        .logo{
+            width: 170px;
+            margin: -40px auto;
+        }
+        .register-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 450px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.75rem;
+            font-size: 0.875rem;
+            transition: all 0.2s;
+            outline: none;
+            font-weight: 500;
+        }
+
+        .input-group input:focus {
+            border-color: #06A3DA;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.05);
+        }
+
+        .btn-register {
+            width: 100%;
+            padding: 0.875rem;
+            background-color:#06A3DA;
+            color: white;
+            border: none;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.875rem;
+        }.text_color{
+            color: #06A3DA;
+        }.bg_color{
+            background-color: #06A3DA;
+        }
+
+        .btn-register:hover {
+            background-color:#06A3DA;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-card">
+        <!-- Logo -->
+        <div class="text-center mb-2">
+            <a href="index.html" class="inline-block">
+                <img src="../img/WhatsApp_Image_2025-12-15_at_19.39.44_73a081ef-removebg-preview.png" alt="Sanad" class="logo">
+            </a>
+            <p class="text-slate-500 text-sm font-medium ">Create your patient profile to start.</p>
+        </div>
+
+        <!-- Form -->
+        <form action="dashboard.html" class="space-y-4">
+            <div class="input-group">
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-1.5 px-1">Full
+                    Name</label>
+                <input type="text" placeholder="John Doe" required>
+            </div>
+
+            <div class="input-group">
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-1.5 px-1">Email
+                    Address</label>
+                <input type="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="input-group">
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-1.5 px-1">Phone
+                    Number</label>
+                <input type="tel" placeholder="+20 123 456 7890" required>
+            </div>
+
+            <div class="input-group">
+                <label
+                    class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-1.5 px-1">Password</label>
+                <input type="password" placeholder="Min. 8 characters" required>
+            </div>
+
+            <div class="input-group">
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-widest mb-1.5 px-1">Confirm
+                    Password</label>
+                <input type="password" placeholder="••••••••••••" required>
+            </div>
+
+            <div class="flex items-start gap-2 py-2">
+                <input type="checkbox" id="terms"
+                    class="mt-1 w-4 h-4 rounded bg_color text_color focus:bg_color" required>
+                <label for="terms" class="text-xs font-medium text-slate-600 leading-relaxed cursor-pointer">
+                    I agree to the <a href="#" class="text_color font-bold hover:underline">Terms of Service</a> and
+                    <a href="#" class="text_color font-bold hover:underline">Privacy Policy</a>.
+                </label>
+            </div>
+
+            <button type="submit" class="btn_go" href="../index.html">
+                Create Account
+            </button>
+        </form>
+
+        <!-- Footer -->
+        <div class=" pt-6 border-t border-slate-100 text-center">
+            <p class="text-xs font-medium text-slate-500">
+                Already have an account? <a href="log_in.html" class="text_color font-bold hover:underline">Login
+                    here</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
