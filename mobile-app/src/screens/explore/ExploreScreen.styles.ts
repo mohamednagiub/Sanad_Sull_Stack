@@ -1,0 +1,85 @@
+import { StyleSheet } from 'react-native';
+import { theme } from '../../theme';
+
+const C = theme.colors;
+
+export const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: C.slate50 },
+  header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, paddingVertical: 16, backgroundColor: C.white, borderBottomWidth: 1, borderBottomColor: C.slate100 },
+  headerBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 4 },
+  headerBadgeText: { color: C.slate900, fontSize: 18, fontWeight: '900' },
+  headerSub: { color: C.slate400, fontSize: 10, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 1.2 },
+  newPostBtn: { flexDirection: 'row', alignItems: 'center', backgroundColor: C.slate900, paddingHorizontal: 20, paddingVertical: 12, borderRadius: 20, gap: 8 },
+  newPostBtnText: { color: C.white, fontWeight: '900', fontSize: 11, textTransform: 'uppercase', letterSpacing: 1 },
+
+  tabBar: { flexDirection: 'row', paddingHorizontal: 20, paddingVertical: 12, backgroundColor: C.white, gap: 8 },
+  tab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 10, borderRadius: 20, backgroundColor: C.slate50 },
+  tabActive: { backgroundColor: C.slate900 },
+  tabText: { color: C.slate400, fontSize: 10, fontWeight: '900', textTransform: 'uppercase', letterSpacing: 0.5 },
+  tabTextActive: { color: C.white },
+
+  feed: { flex: 1 },
+
+  creatorCard: { flexDirection: 'row', alignItems: 'center', backgroundColor: C.white, borderRadius: 32, borderWidth: 1, borderColor: C.slate100, padding: 16, marginBottom: 20, gap: 12, shadowColor: '#000', shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.04, shadowRadius: 8, elevation: 2, position: 'relative' },
+  creatorAvatar: { width: 48, height: 48, borderRadius: 16 },
+  creatorOnline: { position: 'absolute', left: 52, top: 40, width: 12, height: 12, backgroundColor: C.green, borderRadius: 6, borderWidth: 2, borderColor: C.white },
+  creatorInput: { flex: 1, backgroundColor: C.slate50, borderRadius: 20, padding: 14 },
+  creatorPlaceholder: { color: C.slate400, fontWeight: '700', fontSize: 11, textTransform: 'uppercase', letterSpacing: 0.5 },
+
+  loadingContainer: { alignItems: 'center', paddingVertical: 60, gap: 16 },
+  loadingText: { color: C.slate400, fontWeight: '700', fontSize: 10, textTransform: 'uppercase', letterSpacing: 1 },
+  emptyContainer: { alignItems: 'center', backgroundColor: C.white, borderRadius: 48, padding: 48, borderWidth: 2, borderColor: C.slate100, borderStyle: 'dashed', gap: 12 },
+  emptyIcon: { width: 96, height: 96, backgroundColor: C.slate50, borderRadius: 48, alignItems: 'center', justifyContent: 'center' },
+  emptyTitle: { fontSize: 22, fontWeight: '900', color: C.slate900 },
+  emptyDesc: { color: C.slate400, fontWeight: '600', fontSize: 14, textAlign: 'center' },
+  startBtn: { backgroundColor: C.slate900, paddingHorizontal: 32, paddingVertical: 16, borderRadius: 20, marginTop: 8 },
+  startBtnText: { color: C.white, fontWeight: '900', textTransform: 'uppercase', letterSpacing: 1.5, fontSize: 11 },
+
+  postCard: { backgroundColor: C.white, borderRadius: 40, borderWidth: 1, borderColor: C.slate100, marginBottom: 20, overflow: 'hidden', shadowColor: '#000', shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.05, shadowRadius: 16, elevation: 3 },
+  postHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 20, paddingBottom: 0 },
+  postAuthorRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  postAvatarWrap: { position: 'relative' },
+  postAvatar: { width: 48, height: 48, borderRadius: 16 },
+  postRoleBadge: { position: 'absolute', bottom: -2, right: -2, padding: 4, borderRadius: 6, borderWidth: 2, borderColor: C.white },
+  postAuthorName: { fontWeight: '900', color: C.slate900, fontSize: 15 },
+  postMeta: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 2 },
+  postDate: { color: C.slate400, fontSize: 9, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.8 },
+  metaDot: { width: 3, height: 3, backgroundColor: C.slate200, borderRadius: 2 },
+  postRole: { fontSize: 9, fontWeight: '900', textTransform: 'uppercase', letterSpacing: 0.8 },
+  moreBtn: { padding: 8 },
+
+  postBody: { padding: 20 },
+  tagRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 10 },
+  postTag: { backgroundColor: C.slate50, color: C.slate400, fontSize: 9, fontWeight: '900', textTransform: 'uppercase', letterSpacing: 1, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 10, borderWidth: 1, borderColor: C.slate100 },
+  categoryDot: { width: 8, height: 8, borderRadius: 4 },
+  postContent: { color: C.slate600, fontSize: 16, fontWeight: '500', lineHeight: 26 },
+  postImage: { width: '100%', height: 200, borderRadius: 24, marginTop: 12 },
+
+  postFooter: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 20, paddingVertical: 16, borderTopWidth: 1, borderTopColor: C.slate50, gap: 4 },
+  actionButton: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  actionIconWrap: { padding: 8, borderRadius: 14 },
+  actionCount: { color: C.slate400, fontSize: 12, fontWeight: '900' },
+
+  modalOverlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' },
+  modalSheet: { backgroundColor: C.white, borderTopLeftRadius: 40, borderTopRightRadius: 40, padding: 28, paddingBottom: 48, maxHeight: '90%' },
+  modalHandle: { width: 40, height: 4, backgroundColor: C.slate200, borderRadius: 2, alignSelf: 'center', marginBottom: 24 },
+  modalHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 20 },
+  modalTitle: { fontSize: 22, fontWeight: '900', color: C.slate900 },
+  modalSub: { color: C.slate400, fontSize: 9, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 1, marginTop: 4 },
+  closeBtn: { padding: 10, backgroundColor: C.slate50, borderRadius: 16 },
+  authorRow: { flexDirection: 'row', gap: 14, marginBottom: 16 },
+  modalAvatar: { width: 48, height: 48, borderRadius: 16 },
+  contentInput: { flex: 1, backgroundColor: C.slate50, borderRadius: 24, padding: 16, minHeight: 120, fontSize: 16, color: C.slate900, fontWeight: '500', borderWidth: 2, borderColor: C.slate100 },
+  tagScroll: { marginBottom: 20 },
+  tagChip: { paddingHorizontal: 18, paddingVertical: 10, borderRadius: 20, backgroundColor: C.white, borderWidth: 1, borderColor: C.slate100, marginRight: 10 },
+  tagChipActive: { backgroundColor: C.slate900, borderColor: C.slate900 },
+  tagChipText: { color: C.slate400, fontWeight: '900', fontSize: 10, textTransform: 'uppercase', letterSpacing: 0.8 },
+  tagChipTextActive: { color: C.white },
+  publishBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.primary, borderRadius: 24, paddingVertical: 18, gap: 12 },
+  publishBtnText: { color: C.white, fontWeight: '900', textTransform: 'uppercase', letterSpacing: 1.5, fontSize: 12 },
+
+  successContainer: { alignItems: 'center', paddingVertical: 40, gap: 16 },
+  successIcon: { width: 96, height: 96, backgroundColor: '#f0fdf4', borderRadius: 48, alignItems: 'center', justifyContent: 'center' },
+  successTitle: { fontSize: 24, fontWeight: '900', color: C.slate900 },
+  successSub: { color: C.slate400, fontWeight: '700', fontSize: 11, textTransform: 'uppercase', letterSpacing: 1, textAlign: 'center' },
+});

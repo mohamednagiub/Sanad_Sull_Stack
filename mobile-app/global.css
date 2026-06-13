@@ -1,0 +1,4 @@
+/* Tailwind has been removed to fix metro bundler issues on Windows */
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */

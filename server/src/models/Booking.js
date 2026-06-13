@@ -10,6 +10,7 @@ const bookingSchema = new mongoose.Schema({
   patientPhone: { type: String },
   time: { type: String, required: true },
   date: { type: String, required: true },
+  sessionType: { type: String, enum: ['clinic', 'online'], default: 'clinic' },
   status: { type: String, enum: ['pending', 'confirmed', 'cancelled'], default: 'pending' }
 }, { timestamps: true });
 

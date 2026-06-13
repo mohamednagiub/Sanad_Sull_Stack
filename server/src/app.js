@@ -8,6 +8,7 @@ const doctorRoutes = require('./routes/doctorRoutes');
 const bookingRoutes = require('./routes/bookingRoutes');
 const productRoutes = require('./routes/productRoutes');
 const uploadRoutes = require('./routes/uploadRoutes');
+const sensorRoutes = require('./routes/sensorRoutes');
 
 const app = express();
 
@@ -27,6 +28,8 @@ app.use('/api/products', productRoutes);
 app.use('/api/upload', uploadRoutes);
 app.use('/api/admin', require('./routes/adminRoutes'));
 app.use('/api/chat', require('./routes/chatRoutes'));
+app.use('/api/posts', require('./routes/postRoutes'));
+app.use('/api/sensor', sensorRoutes);
 
 // Static Folders
 const uploadsPath = path.join(__dirname, '../uploads');

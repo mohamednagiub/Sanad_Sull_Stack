@@ -1,0 +1,371 @@
+## Project title
+Not found in source code.
+
+## Team Members:
+1. Not found in source code.  
+2. Not found in source code.  
+3. Not found in source code.  
+4. Not found in source code.  
+5. Not found in source code.  
+6. Not found in source code.  
+7. Not found in source code.  
+8. Not found in source code.  
+9. Not found in source code.  
+10. Not found in source code.  
+
+## Project Supervisor:
+Dr. Eng. Not found in source code.
+
+Project report submitted to the Higher Technological Institute  
+for the degree of Bachelor of programming  
+June 2025
+
+---
+
+## Acknowledgment
+Not found in source code.
+
+---
+
+## Abstract
+Not found in source code.
+
+---
+
+## Table of Contents
+Acknowledgment......................................................................................... i  
+
+Abstract..................................................................................................... ii  
+
+Table of content...........................................................................................iv  
+
+List of abbreviations.................................................................................... v  
+
+List of figures.............................................................................................. vi  
+
+List of tables.............................................................................................. viii  
+
+Chapter1 Introduction and Background ......................................................... 1  
+1.1   Introduction................................................................................................................. 2  
+1.2   Problem Definition ..................................................................................................... 10  
+1.3   System Objective ........................................................................................................... 10  
+1.4   System Features    ...........................................................................................................  
+1.5   Motivation  .......................................................................................................................... 7  
+1.6   Summary.........................................................................................................................10  
+
+Chapter 2  Project Planning  .............................................................................................. 15  
+2.1  Project Planning .............................................................................................. 15  
+2.2  Gantt chart .............................................................................................. 17  
+2.3  Project Scheduling ............................................................................................. 20  
+2.4  Risk Identification ............................................................................................. 20  
+
+Chapter 3 Background and Related Systems ............................................................. 22  
+3.1 Historical background ............................................................. 22  
+3.2 Technological [اسم ال projectاسم ال] systems ............................................................. 22  
+3.2.1 machine learning ............................................................. 22  
+3.3 Existing System............................................................. 29  
+3.3.1 Abstract for Preemptive diagnosis of chronic diseases (From Them) ..............................29  
+3.4 About this system............................................................. 30  
+3.4.1 Technologies used............................................................. 30  
+3.4.2 Weaknesses............................................................. 30  
+3.4.3 Advantages............................................................. 30  
+3.4.4 System category.............................................................30  
+
+Chapter 4 System Analysis and Design ............................................................. 31  
+4.1  methodology ............................................................. 31  
+4.2  The Agile Software Development Life Cycle............................................................. 32  
+4.3  System Requirement............................................................. 33  
+4.3.1 Functional Requirement............................................................. 33  
+4.3.2 Non-Functional Requirement............................................................. 34  
+4.4  Use Case diagrams Analysis............................................................. 34  
+4.5  System Sequence Diagram............................................................. 45  
+4.5.1 Patient Sequence Diagram............................................................. 47  
+4.6  Activity Diagram............................................................. 52  
+4.7  Class diagram............................................................. 54  
+4.8  Data Flow Diagram............................................................. 55  
+4.9  Database Diagrams (ERD - schema) ............................................................. 56  
+
+Chapter 5 System Development .............................................................58  
+5.1 User and system requirements to activate the system. ............................................................. 58  
+5.2 Used Technologies   ............................................................. 58  
+5.3 Code screenshots description ............................................................. 59  
+5.3.1 flutter  59  
+5.3.2 Machine Learning  .............................................................59  
+5.3.3 Backend core functions ............................................................. 106  
+5.3.4 security .............................................................59  
+5.4 System Result and Testing .............................................................114  
+
+Chapter 6 Discussion and Conclusion ............................................................. 42  
+6.1  Introduction............................................................................................................... 43  
+6.2  Main Findings ............................................................................................................ 43  
+6.3   Why is this project important ...................................................................................... 45  
+6.4    Practical Implementations.........................................................................................46  
+6.5   Future Recommendation .............................................................................................66  
+6.6    Conclusion Summary .............................................................................................67  
+
+References .................................................................................................... 68  
+
+---
+
+## List of abbreviations
+Abbreviation | Full Name  
+ERD | Not found in source code (template shows Arabic placeholder “دا مثال”).  
+
+---
+
+## List of figures
+Figure 1: Use case diagram of system .................................................................5  
+Figure 2: Class Diagram  of system .................................................................................5  
+Figure 3: Design Pattern of System .......................................................................6  
+Figure 4: Database Design (ERD ) ........................................................... .........9  
+Figure 5: Database Design (Schema) .............................................................16  
+Figure 6: System Architecture of Diagram.......................................................17  
+Figure 7: System Option .......................................................................................17  
+Figure 8: Starting Window...........................................................................................18  
+
+Not found in source code (figures themselves are not included as diagrams; only codebase assets exist).
+
+---
+
+## List of tables
+Table 1: Stages of the project on timeline .............................................................8  
+Not found in source code.
+
+---
+
+# CHAPTER 1
+
+## Chapter 1: Introduction and Background
+
+### 1.1 Introduction
+The project implements a medical platform (“Sanad / سند”) providing:
+- User registration/login with JWT authentication.
+- Doctor listing and doctor data.
+- Booking creation and management.
+- Medical content/posts and comments/likes.
+- AI medical assistant chat (“سند AI”) with action support for booking.
+- Sensor integration (heart rate and SpO2) with ESP32 discovery and live proxy.
+- Admin panel APIs for managing users, bookings, content, doctors’ featured flag, and products.
+
+Related files:
+- Backend (Express): `server/src/app.js`, `server/src/server.js`
+- Auth: `server/src/routes/authRoutes.js`, `server/src/controllers/authController.js`, `server/src/middleware/auth.js`
+- AI chat: `server/src/routes/chatRoutes.js`
+- Doctors/Bookings/Posts/Products: routes/controllers under `server/src/routes/*` and `server/src/controllers/*`
+
+### 1.2 Problem Definition
+Not found in source code.
+
+### 1.3 System Objective
+Not found in source code.
+
+### 1.4 System Features
+1. Authentication & profile management (JWT + roles)
+   - Files: `server/src/routes/authRoutes.js`, `server/src/controllers/authController.js`, `server/src/models/User.js`
+2. Doctor discovery and filtering by query params
+   - Files: `server/src/routes/doctorRoutes.js`, `server/src/controllers/doctorController.js`
+3. Booking creation, listing, and status updates
+   - Files: `server/src/routes/bookingRoutes.js`, `server/src/controllers/bookingController.js`, `server/src/models/Booking.js`
+4. Forum-style posts: fetch, create, like, comment
+   - Files: `server/src/routes/postRoutes.js`, `server/src/controllers/postController.js`, `server/src/models/Post.js`
+5. Medical content library (articles/videos/tips/courses) with admin creation/deletion
+   - Files: `server/src/models/Content.js`, `server/src/controllers/adminController.js`
+6. E-commerce-like products (admin CRUD + public get)
+   - Files: `server/src/models/Product.js`, `server/src/routes/productRoutes.js`, `server/src/controllers/productController.js`, `server/src/controllers/adminController.js`
+7. AI chatbot with provider waterfall (Groq → DeepSeek → OpenAI)
+   - Files: `server/src/routes/chatRoutes.js`, React: `react-app/src/components/ChatBot.tsx`
+8. Sensor data storage and retrieval, plus network discovery/proxy
+   - Files: `server/src/routes/sensorRoutes.js`, `server/src/controllers/sensorController.js`, `server/src/models/SensorReading.js`
+9. Upload images with Multer and static serving
+   - Files: `server/src/routes/uploadRoutes.js`, served static in `server/src/app.js`
+
+### 1.5 Motivation
+Not found in source code.
+
+### 1.6 Summary
+The codebase provides an end-to-end medical platform with:
+- Backend APIs for authentication, doctors, bookings, posts/content/products, AI chat, and sensor integration.
+- A web frontend (React + Redux) and a mobile app (Expo/React Native) that consume backend APIs.
+- Role-based access control for admin routes.
+
+---
+
+# Chapter 2: Project Planning
+
+### 2.1 Project Planning
+Not found in source code.
+
+### 2.2 Gantt Chart
+Not found in source code.
+
+### 2.3 Project Scheduling
+Not found in source code.
+
+### 2.4 Risk Identification
+Not found in source code.
+
+---
+
+# Chapter 3: Background and Related Systems
+
+### 3.1 Historical background
+Not found in source code.
+
+### 3.2 Technological [اسم المشروع] systems
+Not found in source code.
+
+### 3.2.1 machine learning
+The project uses an AI chat integration (not ML training in-repo) via external LLM providers:
+- Groq (`https://api.groq.com/openai/v1/chat/completions`)
+- DeepSeek (`https://api.deepseek.com/v1/chat/completions`)
+- OpenAI (`https://api.openai.com/v1/chat/completions`)
+
+Related files:
+- `server/src/routes/chatRoutes.js`
+
+### 3.3 Existing System
+Not found in source code.
+
+### 3.3.1 Abstract for Preemptive Diagnosis of Chronic Diseases (From Them)
+Not found in source code.
+
+### 3.4 About this system
+
+#### 3.4.1 Technologies used
+Backend:
+- Express, CORS, Helmet, Morgan
+- Mongoose (MongoDB)
+- JSON Web Token (JWT)
+- bcryptjs
+- multer (uploads)
+- express-validator and express-rate-limit
+- axios (AI calls and ESP32 proxy)
+- External AI providers (Groq/DeepSeek/OpenAI)
+
+Frontend (web):
+- React + React Router
+- Redux Toolkit
+- TailwindCSS (via package deps)
+- axios + js-cookie for auth token
+
+Frontend (mobile):
+- Expo + React Native + Expo Router
+- Redux Toolkit
+- axios + AsyncStorage for auth token
+
+Related files:
+- Backend: `server/package.json`, `server/src/*`
+- Web: `react-app/package.json`, `react-app/src/*`
+- Mobile: `mobile-app/package.json`, `mobile-app/src/*`
+
+#### 3.4.2 Weaknesses
+Not found in source code.
+
+#### 3.4.3 Advantages
+Not found in source code.
+
+#### 3.4.4 System category
+The system category in code includes:
+- Web application: `react-app`
+- Mobile application: `mobile-app`
+- Backend API: `server`
+
+Not found in source code for the specific categorical statement beyond code structure.
+
+---
+
+# Chapter 4: System Analysis and Design
+
+### 4.1 methodology
+Not found in source code.
+
+### 4.2 The Agile Software Development Life Cycle
+Not found in source code.
+
+### 4.3 System Requirement
+
+#### 4.3.1 Functional Requirement
+1. User registration
+   - Endpoint: `POST /api/auth/register`
+   - Files: `server/src/routes/authRoutes.js`, `server/src/controllers/authController.js`
+2. User login and JWT issuance
+   - Endpoint: `POST /api/auth/login`
+3. Authenticated “me” and profile update
+   - Endpoints: `GET /api/auth/me`, `PUT /api/auth/profile`
+4. List doctors and fetch doctor by ID
+   - Endpoints: `GET /api/doctors`, `GET /api/doctors/:id`
+5. Create and manage bookings
+   - Endpoints:
+     - `POST /api/bookings` (protected)
+     - `GET /api/bookings` (protected; filters via query params `userId`, `role`)
+     - `GET /api/bookings/patients` (protected)
+     - `PATCH /api/bookings/:id` (protected)
+6. Posts: get posts, create post, like, comment
+   - Endpoints:
+     - `GET /api/posts` (protected)
+     - `POST /api/posts` (protected)
+     - `PUT /api/posts/:id/like` (protected)
+     - `POST /api/posts/:id/comment` (protected)
+7. Products: public listing
+   - Endpoint: `GET /api/products`
+8. AI chat
+   - Endpoint: `POST /api/chat`
+9. Sensor integration
+   - Endpoints:
+     - `POST /api/sensor/readings` (protected)
+     - `GET /api/sensor/readings` (protected)
+     - `GET /api/sensor/live?ip=...` (protected)
+     - `GET /api/sensor/discover` (protected)
+10. Upload images
+   - Endpoint: `POST /api/upload` with `image` field (no auth middleware in route)
+   - Static serving: `GET /uploads/*` via `server/src/app.js`
+11. Admin APIs
+   - Protected by `protect` + `authorize('admin')`
+   - Endpoints include `/api/admin/users`, `/api/admin/bookings`, `/api/admin/content`, `/api/admin/doctors/:id/feature`, `/api/admin/products`, etc.
+
+Related files:
+- `server/src/routes/*.js`
+- `server/src/controllers/*.js`
+
+#### 4.3.2 Non-Functional Requirement
+- Security headers via Helmet (`crossOriginResourcePolicy: false`)
+- JWT-based request authorization for most protected routes (via `protect`)
+- Rate limiting for chat requests (`express-rate-limit`)
+- Input validation for chat payload (`express-validator`)
+- Error handling middleware returns JSON with message/stack (stack hidden in production)
+
+Related files:
+- `server/src/app.js`
+- `server/src/middleware/auth.js`
+- `server/src/routes/chatRoutes.js`
+
+### 4.4 Use Case diagrams Analysis
+Not found in source code (diagrams are not present).  
+Mermaid use-case diagram (conceptual, derived from endpoints; no code changes):
+```mermaid
+flowchart LR
+  Patient[Patient/User] --> Auth[Register/Login]
+  Auth --> Doctors[Browse Doctors]
+  Patient --> Book[Create Booking]
+  Patient --> Posts[Browse/Create Posts]
+  Patient --> Chat[AI Chat]
+  Patient --> Sensor[Submit/Read Sensor Readings]
+  Admin[Admin] --> AdminAPI[Manage Users/Bookings/Content/Doctors/Products]
+```
+
+### 4.5 System Sequence Diagram
+Not found in source code.
+
+### 4.5.1 Patient Sequence Diagram
+Mermaid sequence diagram (derived from request flow):
+```mermaid
+sequenceDiagram
+  participant U as Patient (Web/Mobile)
+  participant API as Backend API (/api)
+  participant Auth as JWT Middleware
+  participant DB as MongoDB (Mongoose)
+  U->>API: POST /auth/login (email,password)
+  API->>Auth: validate credentials (User model matchPassword)
+  Auth->>DB: find user by email / save token fields
+  DB-->>Auth: user record
+  API-->>
